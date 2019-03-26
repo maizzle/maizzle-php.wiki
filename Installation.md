@@ -1,5 +1,3 @@
-# Installing Maizzle PHP
-
 ## Requirements
 
 Maizzle PHP needs a few tools installed on your machine:
