@@ -1,8 +1,3 @@
-# Maizzle PHP
-
-Build HTML emails fast with utility-first CSS
-
-
 ### What is it?
 
 Maizzle PHP is a build system for rapid HTML email development. It's like a static site generator, but tailored to email.
