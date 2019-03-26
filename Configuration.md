@@ -1,5 +1,3 @@
-# Configuration
-
 Maizzle PHP uses Jigsaw's `config.php` files to allow for environment-specific project settings.
 These are PHP arrays with key-value pairs that define certain options, and can even include functions.
 
