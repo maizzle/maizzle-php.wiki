@@ -13,7 +13,7 @@ For example, Maizzle PHP does this in the master layout with the `email.blade.ph
 
 First, create a file at `source/_partials/sidebar.blade.php`, with the following content:
 
-```php
+```html
 <table>
   <tr>
     <td>
@@ -28,12 +28,8 @@ Then, use `@include()` to pull it in a layout or a page:
 ```php
 @include('_partials.sidebar')
 ```
-<div class="bg-grey-lightest border-l-4 border-blue p-4 mb-4" role="alert">
-  <div class="text-grey-darker">Since it's a Blade file, it can contain both HTML and Blade syntax, and even plain PHP.</div>
-</div>
 
-
----
+**Note**: Since it's a Laravel Blade file, it can contain both HTML and Blade syntax, and even plain PHP.
 
 ## Components
 
@@ -50,9 +46,9 @@ You can register a Blade component alias inside `blade.php`, as described [here]
 Maizzle PHP currently comes with one component alias: an Outlook VML background image component.
 The component file is a Blade file in the `source/_components` directory:
 
-```php
-// source/_components/vmlbg.blade.php
+`source/_components/vmlbg.blade.php`
 
+```blade
 <!--[if mso]>
 <v:image src="{{ $src }}" xmlns:v="urn:schemas-microsoft-com:vml" style="width:{{ $width }}px;height:{{ $height }}px;" />
 <v:rect fill="false" stroke="false" style="position:absolute;width:{{ $width }}px;height:{{ $height }}px;">
@@ -71,7 +67,7 @@ $bladeCompiler->component('_components.vmlbg');
 
 We can now use it in a layout or page:
 
-```php
+```blade
 @vmlbg(['src' => 'https://url.to/image.jpg', 'width' => 600, 'height' => 400])
     // your HTML to be overlayed on top of the image
 @endvmlbg
